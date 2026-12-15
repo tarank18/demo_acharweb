@@ -1,0 +1,6 @@
+{
+  "name": "ACHAAR SOCIAL.",
+  "description": "Old-school recipes. New-school attitude. Bold, handcrafted Indian pickles crafted for modern tables — discover our flavours and order directly on WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
